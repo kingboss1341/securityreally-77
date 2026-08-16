@@ -1,0 +1,30 @@
+# Dependencies and builds
+node_modules/
+.next/
+out/
+coverage/
+dist/
+
+# Environment files and secrets
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Logs and runtime data
+*.log
+logs/
+*.pid
+*.seed
+*.pid.lock
+*.tsbuildinfo
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local database / cache volumes
+postgres-data/
+redis-data/
